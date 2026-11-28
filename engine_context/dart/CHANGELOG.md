@@ -1,5 +1,6 @@
 ## 0.6.0-dev.0
 
+- Support code_assets 2.2 and the matching native_toolchain_rust builder.
 - Prepare next minor prerelease.
 
 ## 0.5.5
